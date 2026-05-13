@@ -1,0 +1,58 @@
+{
+  "pages": [
+    {
+      "path": "pages/case-list/index",
+      "style": {
+        "navigationBarTitleText": "案件列表",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/case-detail/index",
+      "style": {
+        "navigationBarTitleText": "案件详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/risk-board/index",
+      "style": {
+        "navigationBarTitleText": "风险看板",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/material-upload/index",
+      "style": {
+        "navigationBarTitleText": "材料上传",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "案件管理系统",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f7fa"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1890ff",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/case-list/index",
+        "text": "案件列表",
+        "iconPath": "static/icons/case.png",
+        "selectedIconPath": "static/icons/case-active.png"
+      },
+      {
+        "pagePath": "pages/risk-board/index",
+        "text": "风险看板",
+        "iconPath": "static/icons/risk.png",
+        "selectedIconPath": "static/icons/risk-active.png"
+      }
+    ]
+  }
+}
