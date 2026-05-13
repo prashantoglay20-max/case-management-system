@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build:h5",
+  "devCommand": "npm run dev:h5",
+  "outputDirectory": "dist/build/h5",
+  "framework": "vue",
+  "installCommand": "npm install",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
